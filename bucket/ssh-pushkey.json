@@ -1,12 +1,12 @@
 {
-    "version": "1.9.3",
+    "version": "1.9.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kwrkb/ssh-pushkey/releases/download/v1.9.3/ssh-pushkey_windows_amd64.zip",
+            "url": "https://github.com/kwrkb/ssh-pushkey/releases/download/v1.9.4/ssh-pushkey_windows_amd64.zip",
             "bin": [
                 "ssh-pushkey.exe"
             ],
-            "hash": "d3b99bf02eec735438aafad887bd47b3a8bcda65129c1dfd1a09746c94488795"
+            "hash": "cc889709570d71b90044e434ee1fefda41e414149ef44e1faaff648ace447c02"
         }
     },
     "homepage": "https://github.com/kwrkb/ssh-pushkey",
